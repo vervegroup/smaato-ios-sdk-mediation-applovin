@@ -7,6 +7,6 @@
 
 #import <AppLovinSDK/AppLovinSDK.h>
 
-@interface SmaatoApplovinMediationAdapter:ALMediationAdapter<MAAdViewAdapter, MAInterstitialAdapter, MARewardedAdapter>
+@interface SmaatoApplovinMediationAdapter:ALMediationAdapter<MAAdViewAdapter, MAInterstitialAdapter, MARewardedAdapter, MANativeAdAdapter>
 
 @end
